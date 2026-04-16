@@ -1,5 +1,5 @@
 .footer {
-  background: #e78f29;
+  background: #ff8a5b;
   padding-top: 34px;
   padding-bottom: 34px;
 
@@ -37,11 +37,10 @@
 .footer-link {
   display: flex;
   align-items: center;
-  font-family: 'Bowlby One SC', sans-serif;
-  font-weight: 400;
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 600;
   font-size: 20px;
-  line-height: 1.5;
-  color: #1f2a37;
+  color: #3a2e2a;
   transition: color 0.3s ease-in-out;
 
   @include media(desktop) {
@@ -57,7 +56,7 @@
   font-weight: 400;
   font-size: 12px;
   line-height: 1.5;
-  color: #1f2a37;
+  color: #3a2e2a;
 
   @include media(desktop) {
     text-align: center;

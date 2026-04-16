@@ -4,8 +4,8 @@
 }
 
 .hero-bg-wrapper {
-  padding-top: 387px;
-  padding-bottom: 102px;
+  padding-top: 113px;
+  padding-bottom: 88px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
@@ -15,8 +15,8 @@
   background-size: auto;
 
   @include media(desktop) {
-    padding-top: 178px;
-    padding-bottom: 162px;
+    padding-top: 179px;
+    padding-bottom: 207px;
     max-width: 1440px;
     background-image: url(../img/hero/hero-bg-desk.jpg);
   }
@@ -36,11 +36,11 @@
 .hero-title-img {
   margin-left: auto;
   margin-right: auto;
-  margin-bottom: 65px;
+  margin-bottom: 356px;
 
   @include media(desktop) {
     margin: 0;
-    margin-bottom: 62px;
+    margin-bottom: 36px;
   }
 }
 
