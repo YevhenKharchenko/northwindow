@@ -5,42 +5,18 @@
 
 .mechanics-bg-wrapper {
   padding-top: 80px;
-  padding-bottom: 20px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
-  background-image: url(../img/mechanics/mechanics-bg-mob.png);
-  background-repeat: no-repeat;
-  background-position: bottom right;
-  background-size: auto;
+  overflow: hidden;
 
   @include media(desktop) {
-    padding-top: 160px;
-    padding-bottom: 0;
+    padding-top: 150px;
     max-width: 1440px;
-    background-image: url(../img/mechanics/mechanics-bg-desk.png);
-    background-position: bottom 22px center;
   }
 }
 
 .mechanics-container {
-  @include media(desktop) {
-  }
-}
-
-.mechanics-content-wrapper {
-  @include media(desktop) {
-    display: flex;
-    align-items: center;
-    gap: 155px;
-    margin-left: 215px;
-  }
-}
-
-.mechanics-text-wrapper {
-  @include media(desktop) {
-    max-width: 385px;
-  }
 }
 
 .mechanics-title {
@@ -48,52 +24,78 @@
   }
 }
 
+.mechanics-swiper-container {
+  max-width: 305px;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include media(desktop) {
+    max-width: 1440px;
+  }
+}
+
+.mechanics-swiper-container.show {
+  visibility: visible;
+}
+
+.mechanics-swiper-wrapper {
+  @include media(desktop) {
+  }
+}
+
+.mechanics-slide {
+  width: 100%;
+  max-width: 305px;
+
+  @include media(desktop) {
+  }
+}
+
 .mechanics-img {
+  @include media(desktop) {
+  }
+}
+
+.controls {
   display: none;
 
   @include media(desktop) {
-    display: block;
-    min-width: 280px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 28px;
   }
 }
 
-.mechanics-list {
+.arrow-btn {
   display: flex;
-  flex-direction: column;
-  gap: 14px;
-  margin-bottom: 22px;
-
-  @include media(desktop) {
-  }
-}
-
-.mechanics-list-item {
-  display: flex;
+  justify-content: center;
   align-items: center;
-  gap: 12px;
+  transition: transform 0.3s ease-in-out;
+
+  &:active {
+    transform: scale(0.9);
+  }
 
   @include media(desktop) {
+    &:hover {
+      transform: scale(1.1);
+
+      .arrow-icon {
+      }
+    }
+  }
+
+  &[disabled] {
+    cursor: not-allowed;
+    opacity: 0.5;
+
+    &:hover {
+      transform: none;
+    }
   }
 }
 
-.mechanics-item-text {
-  font-family: 'Nunito', sans-serif;
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 1.5;
-  color: #1f2a37;
-
-  @include media(desktop) {
-  }
-}
-
-.mechanics-text {
-  font-family: 'Fredoka', sans-serif;
-  font-weight: 400;
-  font-size: 20px;
-  line-height: 1.5;
-  color: #1f2a37;
-
-  @include media(desktop) {
-  }
+.arrow-icon {
 }

@@ -3,4 +3,4 @@ Disallow: /admin/
 Disallow: /private/
 Allow: /
 
-Sitemap: https://fieldcross.online/sitemap.xml
+Sitemap: https://northwindow.pro/sitemap.xml

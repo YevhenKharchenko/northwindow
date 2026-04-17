@@ -8,11 +8,17 @@
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
-  overflow: hidden;
+  background-image: url(../img/features/features-bg-mob.png);
+  background-repeat: no-repeat;
+  background-position: top 156px center;
+  background-size: auto;
 
   @include media(desktop) {
-    padding-top: 160px;
+    padding-top: 150px;
+    padding-bottom: 226px;
     max-width: 1440px;
+    background-image: url(../img/features/features-bg-desk.png);
+    background-position: top 150px center;
   }
 }
 
@@ -22,62 +28,17 @@
 }
 
 .features-title {
-  @include media(desktop) {
-  }
-}
-
-.features-swiper-container {
-  max-width: 305px;
-  margin-left: auto;
-  margin-right: auto;
+  margin-bottom: 241px;
 
   @include media(desktop) {
-    max-width: 1440px;
-  }
-}
-
-.features-swiper-container.show {
-  visibility: visible;
-}
-
-.features-swiper-wrapper {
-  @include media(desktop) {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: start;
-    gap: 20px;
-  }
-}
-
-.features-slide {
-  width: 100% !important;
-  max-width: 305px;
-
-  @include media(desktop) {
-    max-width: 413px;
+    margin-bottom: 60px;
   }
 }
 
 .features-img {
   margin-left: auto;
   margin-right: auto;
-  margin-bottom: 6px;
 
   @include media(desktop) {
-  }
-}
-
-.features-item-text {
-  padding: 0 20px;
-  font-family: 'Nunito', sans-serif;
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 1.5;
-  text-align: center;
-  color: #1f2a37;
-
-  @include media(desktop) {
-    padding: 0 70px;
   }
 }
